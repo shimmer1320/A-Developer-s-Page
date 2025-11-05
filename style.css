@@ -1,0 +1,96 @@
+body{
+    background-color: rgb(248, 203, 188);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+
+}
+
+.pic_section{
+    background-image: url(images/sham.jpg);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.largeText{
+    color:aliceblue;
+    font-size: 50px;
+     font-weight: 100;
+     letter-spacing: 4px;
+}
+.mediumText{
+    color: aliceblue;
+    font-size: 35px;
+    margin:0px;
+     font-weight: 100;
+     }
+
+.blackBox{
+    background-color: black;
+    text-align: center;
+    min-height: 100px;
+}
+
+.imgLinks{
+    width: 300px;
+
+}
+.card{
+     background-color: blanchedalmond; 
+    max-width: 315px;
+    height:400px ;
+    border-radius: 20px;
+     box-shadow: 10px 10px 10px black;
+     text-align: center;
+     margin: 50px;
+     
+}
+.card:hover{
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+.work{
+
+    display: flex;
+    justify-content: center;
+}
+
+.Lbox,.Rbox{
+    background-color: antiquewhite;
+  min-height: 150px;
+  min-width: 300px; 
+  margin: 50px; 
+  padding: 25px;
+  color: white;
+  text-align: center;
+}
+.bottom_section{
+  display:flex  ;
+  justify-content: center;
+}
+
+p{
+    font-size: 20px;
+    letter-spacing: 0.10;
+}
+
+.Lbox{
+    background-color: blueviolet;
+    
+}
+
+.Rbox{
+    background-color: coral;
+   
+}
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    font-size: 30px;
+}
